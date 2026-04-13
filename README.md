@@ -133,15 +133,6 @@ Each lab README follows the same structure:
 - [Day 35 - Deploy & Manage App on AWS](./Day%2035%20-%20Deploy%20%26%20Manage%20App%20on%20AWS/README.md)
 - [Day 40 - Troubleshoot EC2 Internet Access](./Day%2040%20-%20Troubleshoot%20EC2%20Internet%20Access/README.md)
 
-## Commit Convention
-
-One lab should map to one clean commit.
-
-Examples:
-- `lab(day-01): create EC2 key pair — nautilus-kp, RSA`
-- `lab(day-02): create security group — required inbound rules`
-- `lab(day-03): create subnet — VPC, AZ, CIDR`
-
 ## Final Note
 
 This repository is being built as a serious cloud learning journal, not just a collection of answers.
